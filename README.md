@@ -6,7 +6,7 @@ Personal notes, small code experiments and honest takeaways from the **7th Annua
 **28 December 2026 to 7 January 2027 | Kathmandu World School, Suryabinayak, Bhaktapur, Nepal**
 Organised by [NAAMII](https://www.naamii.org.np/) | [Official website](https://www.anais.naamii.org.np/)
 
-By **[YOUR NAME]** | [LinkedIn]([YOUR LINKEDIN URL])
+By **[Suwarna Pyakurel]** | [LinkedIn]([www.linkedin.com/in/suwarnapyakurel])
 
 ---
 
