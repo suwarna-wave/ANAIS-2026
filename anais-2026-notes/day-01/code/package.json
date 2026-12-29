@@ -1,0 +1,1 @@
+{ "name": "anais-2026-day-01", "private": true, "type": "module", "dependencies": { "gpt-tokenizer": "^3.0.0" } }

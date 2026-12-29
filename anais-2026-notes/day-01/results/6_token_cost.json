@@ -1,0 +1,49 @@
+{
+  "source": "UDHR Articles 1-30, NLTK udhr2",
+  "characters": {
+    "English": 8597,
+    "Nepali": 7746,
+    "Hindi": 9008,
+    "Maithili": 7569
+  },
+  "tokens": {
+    "GPT-2 era (r50k)": {
+      "English": 1660,
+      "Nepali": 12535,
+      "Hindi": 14043,
+      "Maithili": 12129
+    },
+    "GPT-4 era (cl100k)": {
+      "English": 1645,
+      "Nepali": 7895,
+      "Hindi": 8811,
+      "Maithili": 7778
+    },
+    "GPT-4o era (o200k)": {
+      "English": 1644,
+      "Nepali": 2368,
+      "Hindi": 2640,
+      "Maithili": 2727
+    }
+  },
+  "ratio_to_english": {
+    "GPT-2 era (r50k)": {
+      "English": 1,
+      "Nepali": 7.55,
+      "Hindi": 8.46,
+      "Maithili": 7.31
+    },
+    "GPT-4 era (cl100k)": {
+      "English": 1,
+      "Nepali": 4.8,
+      "Hindi": 5.36,
+      "Maithili": 4.73
+    },
+    "GPT-4o era (o200k)": {
+      "English": 1,
+      "Nepali": 1.44,
+      "Hindi": 1.61,
+      "Maithili": 1.66
+    }
+  }
+}
