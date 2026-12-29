@@ -1,5 +1,5 @@
 # ANAIS-2026
-# ANAIS 2026: 11 Days of AI, Explained
+# ANAIS 2026: 11 Days of Winter AI School, Explained from my LENS
 
 Personal notes, small code experiments and honest takeaways from the **7th Annual Nepal AI School (ANAIS 2026)**.
 
