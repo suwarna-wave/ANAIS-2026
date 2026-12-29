@@ -14,7 +14,6 @@ By **[Suwarna Pyakurel]** | [LinkedIn]([www.linkedin.com/in/suwarnapyakurel])
 
 Slides show what was taught. They rarely show what clicked, what was confusing, or what happens when you try the idea yourself. This repository is my attempt to write that part down, one day at a time.
 
-[TWO OR THREE SENTENCES FROM YOU: who you are, why you joined ANAIS, what you hope to leave with.]
 
 ## Start here
 
