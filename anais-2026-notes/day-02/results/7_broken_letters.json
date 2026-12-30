@@ -1,0 +1,105 @@
+{
+  "source": "UDHR Articles 1-30, NLTK udhr2",
+  "encoders": {
+    "GPT-2 era (r50k)": {
+      "English": {
+        "tokens": 1660,
+        "not_a_whole_character": 0,
+        "share_broken": 0,
+        "words": 1396,
+        "words_that_are_one_token": 1384,
+        "share_whole_words": 0.9914
+      },
+      "Nepali": {
+        "tokens": 12535,
+        "not_a_whole_character": 11686,
+        "share_broken": 0.9323,
+        "words": 1135,
+        "words_that_are_one_token": 0,
+        "share_whole_words": 0
+      }
+    },
+    "GPT-4 era (cl100k)": {
+      "English": {
+        "tokens": 1645,
+        "not_a_whole_character": 0,
+        "share_broken": 0,
+        "words": 1396,
+        "words_that_are_one_token": 1382,
+        "share_whole_words": 0.99
+      },
+      "Nepali": {
+        "tokens": 7895,
+        "not_a_whole_character": 5498,
+        "share_broken": 0.6964,
+        "words": 1135,
+        "words_that_are_one_token": 0,
+        "share_whole_words": 0
+      }
+    },
+    "GPT-4o era (o200k)": {
+      "English": {
+        "tokens": 1644,
+        "not_a_whole_character": 0,
+        "share_broken": 0,
+        "words": 1396,
+        "words_that_are_one_token": 1381,
+        "share_whole_words": 0.9893
+      },
+      "Nepali": {
+        "tokens": 2368,
+        "not_a_whole_character": 20,
+        "share_broken": 0.0084,
+        "words": 1135,
+        "words_that_are_one_token": 560,
+        "share_whole_words": 0.4934
+      }
+    }
+  },
+  "example": {
+    "word": "स्वतन्त्रता",
+    "meaning": "freedom",
+    "pieces": {
+      "GPT-2 era (r50k)": [
+        " �",
+        "�",
+        "�",
+        "�",
+        "�",
+        "�",
+        "�",
+        "�",
+        "�",
+        "�",
+        "�",
+        "�",
+        "�",
+        "�",
+        "�",
+        "�",
+        "�",
+        "�",
+        "�",
+        "�",
+        "ा"
+      ],
+      "GPT-4 era (cl100k)": [
+        " स",
+        "्�",
+        "�",
+        "त",
+        "न",
+        "्�",
+        "�",
+        "्र",
+        "त",
+        "ा"
+      ],
+      "GPT-4o era (o200k)": [
+        " स्वत",
+        "न्त्र",
+        "ता"
+      ]
+    }
+  }
+}

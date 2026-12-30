@@ -1,0 +1,198 @@
+{
+  "full": 4096,
+  "small_orders": 8,
+  "orders": {
+    "ijkl": {
+      "ranks": [
+        8,
+        1,
+        8
+      ],
+      "stored": 256
+    },
+    "ijlk": {
+      "ranks": [
+        8,
+        1,
+        8
+      ],
+      "stored": 256
+    },
+    "ikjl": {
+      "ranks": [
+        8,
+        64,
+        8
+      ],
+      "stored": 8320
+    },
+    "iklj": {
+      "ranks": [
+        8,
+        64,
+        8
+      ],
+      "stored": 8320
+    },
+    "iljk": {
+      "ranks": [
+        8,
+        64,
+        8
+      ],
+      "stored": 8320
+    },
+    "ilkj": {
+      "ranks": [
+        8,
+        64,
+        8
+      ],
+      "stored": 8320
+    },
+    "jikl": {
+      "ranks": [
+        8,
+        1,
+        8
+      ],
+      "stored": 256
+    },
+    "jilk": {
+      "ranks": [
+        8,
+        1,
+        8
+      ],
+      "stored": 256
+    },
+    "jkil": {
+      "ranks": [
+        8,
+        64,
+        8
+      ],
+      "stored": 8320
+    },
+    "jkli": {
+      "ranks": [
+        8,
+        64,
+        8
+      ],
+      "stored": 8320
+    },
+    "jlik": {
+      "ranks": [
+        8,
+        64,
+        8
+      ],
+      "stored": 8320
+    },
+    "jlki": {
+      "ranks": [
+        8,
+        64,
+        8
+      ],
+      "stored": 8320
+    },
+    "kijl": {
+      "ranks": [
+        8,
+        64,
+        8
+      ],
+      "stored": 8320
+    },
+    "kilj": {
+      "ranks": [
+        8,
+        64,
+        8
+      ],
+      "stored": 8320
+    },
+    "kjil": {
+      "ranks": [
+        8,
+        64,
+        8
+      ],
+      "stored": 8320
+    },
+    "kjli": {
+      "ranks": [
+        8,
+        64,
+        8
+      ],
+      "stored": 8320
+    },
+    "klij": {
+      "ranks": [
+        8,
+        1,
+        8
+      ],
+      "stored": 256
+    },
+    "klji": {
+      "ranks": [
+        8,
+        1,
+        8
+      ],
+      "stored": 256
+    },
+    "lijk": {
+      "ranks": [
+        8,
+        64,
+        8
+      ],
+      "stored": 8320
+    },
+    "likj": {
+      "ranks": [
+        8,
+        64,
+        8
+      ],
+      "stored": 8320
+    },
+    "ljik": {
+      "ranks": [
+        8,
+        64,
+        8
+      ],
+      "stored": 8320
+    },
+    "ljki": {
+      "ranks": [
+        8,
+        64,
+        8
+      ],
+      "stored": 8320
+    },
+    "lkij": {
+      "ranks": [
+        8,
+        1,
+        8
+      ],
+      "stored": 256
+    },
+    "lkji": {
+      "ranks": [
+        8,
+        1,
+        8
+      ],
+      "stored": 256
+    }
+  }
+}
